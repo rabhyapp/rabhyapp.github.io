@@ -1,0 +1,4 @@
+Contact: https://wa.me/201555262373
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://rabhyapp.github.io/.well-known/security.txt
